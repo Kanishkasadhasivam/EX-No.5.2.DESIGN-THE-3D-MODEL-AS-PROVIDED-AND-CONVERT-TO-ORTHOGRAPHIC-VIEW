@@ -41,4 +41,6 @@ Switch to drawing mode from design mode
 
 
 ## RESULT:
+<img width="1917" height="1021" alt="image" src="https://github.com/user-attachments/assets/e14f7a2f-0a78-44ca-82a2-e1b42ad6ee49" />
+
 Thus, the given 3D model is converted into orthographic view.
